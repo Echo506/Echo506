@@ -11,8 +11,8 @@
 ### `whoami`
 
 - Computer science student and law professional
-- Cybersecurity enthusiast, currently studying at **Universidad San Marcos (USAM)**
-- Currently completing my thesis for a Bachelor’s degree in Law at **Universidad Castro Carazo**.
+- Cybersecurity student at **Universidad San Marcos (USAM)**, currently completing my degree; 8 courses remaining to graduate.
+- - Currently completing my thesis for a Bachelor’s degree in Law at **Universidad Castro Carazo**.
 - Building **ISO 27001 compliance tooling** and defensive security utilities
 - Long life learner
 - Follower of Jesus
